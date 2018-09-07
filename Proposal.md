@@ -1,6 +1,6 @@
-DECO3500 - Social and Mobile Computing Workshop 1
-Team - Nondescript
-Concept Proposal
+## DECO3500 - Social and Mobile Computing Workshop 1
+## Team - Nondescript
+# Concept Proposal
 
 
 Authors:  
@@ -23,11 +23,11 @@ Duy Le
 
 
 
-Introduction
+### Introduction
 
 The project we have chosen for DECO3500 is to explore and design a solution for Gaming addiction in Adolescents. We aim to research, understand and design solutions for the underlying factors of this problem space. Our goals as a team for this semester is to produce a series of iterative prototypes that address and provide realistic solutions to this problem space; more specifically we want our solution to have useful merit within our intended audience and domain.
  
-Domain/Problem Space
+### Domain/Problem Space
 
 The Gaming Industry has gained increasing popularity in recent years, partly due to the rapid advances in technology and social media coverage. However, their growing presence also poses a serious threat to adolescent players, since they are more vulnerable to behavioural implications. Using findings from the domain research and our independent research, we look into how gaming is affecting adolescents and explore potential solutions to educate parents and help them moderate their children’s gaming habits. 
 
@@ -57,7 +57,7 @@ This can be done by installing a software on their children’s devices, subscri
 
 
 
-Design Opportunity / Concept
+### Design Opportunity / Concept
 
 
 For our project the team has decided to focus around the concept of information sharing and awareness. More specifically we think that parents nowadays want the best for their children but do not always have time or tools to monitor them as much as they would like. According to both the domain research that our fellow students conducted as well as our own independent research, it's clear that gaming addiction is a real and important concern for both the physical and mental wellbeing of an adolescent ,this is something that parents should be showing a greater concern for; however in reality most parents lack the time or knowledge to accurately gauge or remedy the addiction.
@@ -72,7 +72,7 @@ As stated above, the audience for this application would be the parents or guard
 
 In the market currently there are not that many social or mobile solutions for this problem at all. The few that exist focus solely on detecting and stopping all forms of gaming over the network such as console or mobile phone gaming. We intend to differ from these solutions by not being such a black and white solution of outright stopping all gaming, but instead making the parent (or adolescent) aware of how much time they have invested into gaming and how this can reach dangerous levels if not monitored and acted upon. The social aspect comes into play due to the fact that both the parent and adolescent can download the app and see the data together, this includes the ability for the parents to message the child or adolescent through the app with the message appearing in game if the adolescent is currently gaming; this way the parent can give a friendly reminder to do chores or a certain task etc. without having to be within physical proximity
 
-Plan of Work
+### Plan of Work
 In terms of how we intend to conduct this project, our aims and method flows can be broken down into four distinct stages:
 Phase 1: Initial Requirements & Design (Week 8)
 As stated prior, our solution to the issue of gaming addiction in adolescents comes in the form of a web/mobile application that links to and monitors an individual’s game account activity in order to help moderate use. Furthermore, we have also already identified our target audience to consist of an adolescent’s guardians should they fall on the younger end of the spectrum or the adolescent themselves if they are older. With these initial requirements set, the first thing we need to do is conduct target research into our audience, which will consist of three distinct phases in of themselves. The first will focus around a general populace survey aimed at all individuals regardless of whether the fit the demographic and designed to gather insight regarding public opinion on game addiction. This will likely consist of a survey ranging between 10 – 15 questions and will be disseminated online. The second phase of research will involve conducting specifically tailored interviews with members of the target demographic, i.e. children, teenagers, and parents. These interviews will be centred around learning how gaming addiction is personally affecting their lives at the moment and what strategies they are using to try and combat it. The final piece of research will be a set of interviews with school teachers, more specifically those who tech younger members of the demographic, to see how gaming addiction is affecting their schooling and the classroom environment as a whole. Once all of this information has been collected, we will use it to help tailor the focus of our initial prototype.
@@ -84,33 +84,33 @@ Phase 4: Final Prototype (Week 13)
 The final form of the prototype as it will stand in this phase of the assignment is up completely dependent on how each of its prior iterations performs, and as such is difficulty to comment on in terms of design or function outside of the general acknowledgment that changes will be made based on said feedback. What can be said though is that, as this iteration of the prototype will be the one presented at design showcase, it will need to be robust in its form and complete in its feature set, presenting a user with an accurate representation of the applications final use. With this finality in mind there will likely be no further forms of user testing past this stage, though minor tests prior to showcase will surely be a reality. Despite this it will be important for us not to treat this prototype as a final product and to be mindful of any possible improvements that could be made in the future.
 
 
-Score analysis 
-Strengths
+### Score analysis 
+_Strengths_
 We have a strong understanding of gaming and the problems addiction to it can have.
 Between the five of us we have a good foundation of UX designers who are passionate about this Domain space.
 We have a very flexible, fluid and open minded approach to our design process, no idea is too precious to be spared from critique or redesign if it improves our prototype.
 Good access to user groups; we have access to Teachers and Adolescents who game to various degrees.
 
-Challenges
+_Challenges_
 A tight schedule of uni courses and work keeps us from meeting more than once a week realistically.
 Providing a social and mobile solution to this domain is challenging due to the maturity and understanding level of some of our user group, we have to design around this potential problem.
 Addiction’s are often always multifaceted and deeply personal so cannot be easily overcome with a comparatively simple application or device we may develop, understanding what we can do and can’t do will be a big challenge.
 
-Options
+_Options_
 There is a very real possibility that we struggle to come to grips with the domain and accurately propose a solution for the problem space that is actually beneficial to the user in a social or mobile way. We must ensure user testing informs us of our progress to maximise productive time spent on the right prototype.
 The team has the potential to produce an amazing prototype we can be proud of, however making sure our energy is spent in the right areas is crucial.
 The nature of this problem does insure a rather decent grasp of modern mobile and social technology from our main user group, we can leverage this in our prototype.
 
-Responses
+_Responses_
 Measuring and understanding the user feedback we get for our first prototype will be very important in gauging if we are on the right track for the final prototype, we do not want the solution to be so suffocating to enjoyable gaming that it reduces the positive aspects along with the negative aspects of gaming addiction.
 A possible consequence of misunderstanding our responses will be poorly iterated upon prototypes that do not focus on what users did and did not like.
 We want to avoid a response from parents that our solution erodes privacy or is simply a virtual parent.
 
-Effectiveness
+_Effectiveness_
 To maximise our teams strengths we should strive to ensure time together as a team is focused and productive
 Ideally the final prototype will affect all the targeted user groups in a positive and beneficial way.
 
-Team 
+### Team 
 
 Team Nondescript consist of :
 
