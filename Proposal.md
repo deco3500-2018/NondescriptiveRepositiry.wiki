@@ -4,11 +4,11 @@
 
 
 Authors:  
-Zach Clark
-Adam Roe
-Scott Phillips
-Kyle Pettigrew
-Duy Le
+* Zach Clark
+* Adam Roe
+* Scott Phillips
+* Kyle Pettigrew
+* Duy Le
 
 
 
