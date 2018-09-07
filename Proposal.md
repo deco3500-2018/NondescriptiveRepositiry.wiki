@@ -9,20 +9,6 @@ Authors:
 * Scott Phillips
 * Kyle Pettigrew
 * Duy Le
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### Introduction
 
 The project we have chosen for DECO3500 is to explore and design a solution for Gaming addiction in Adolescents. We aim to research, understand and design solutions for the underlying factors of this problem space. Our goals as a team for this semester is to produce a series of iterative prototypes that address and provide realistic solutions to this problem space; more specifically we want our solution to have useful merit within our intended audience and domain.
@@ -49,13 +35,6 @@ Managing usage to limit access by setting time limit
 Monitoring activities to check activities online via alerts and reporting. 
 
 This can be done by installing a software on their children’s devices, subscribing to online filtering services or a combination of both. The effectiveness of these tools can be assessed using a dedicated framework such as the SIP-BENCH III that looks into the functionality, effectiveness, usability and security of each tool. Depending on the context and approach, such framework can be useful to help us develop an effective and accurate product for our target audience. 
-
-
-
-
-
-
-
 
 ### Design Opportunity / Concept
 
@@ -133,47 +112,16 @@ My aspirations for this course is to gain more knowledge and understanding about
 
 Joe Le: Bachelor of IT, majoring in UX design.
 
-In this course, I aspire to gain more knowledge about the current landscape of social and mobile computing, and use the skills I have learned thus far to develop potential solutions for a particular problem within a scope. By the end of this project, I hope to gain better product development skills and more experience working collaboratively with other members to solve a problem. 
-
-
-
-
-
-
-
-
-
-
-
-
+In this course, I aspire to gain more knowledge about the current landscape of social and mobile computing, and use the skills I have learned thus far to develop potential solutions for a particular problem within a scope. By the end of this project, I hope to gain better product development skills and more experience working collaboratively with other members to solve a problem.
 
 APPENDIX
 Appendix A
 https://www.fusioncharts.com/ 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 https://lvcharts.net/App/examples/v1/wpf/Material%20Design 
 
+### BIBLIOGRAPHY
 
-BIBLIOGRAPHY
-
-Brown, R.I.F. (1991). Gaming, gambling and other addictive play. In J.H. Kerr & M.J. Apter (Eds.), Adult place: A reversal theory approach (pp. 101-118). Amsterdam: Swets & Zeitlinger.
-
-Hellström, C., Nilsson, K. W., Leppert, J., & Åslund, C. (2012). Influences of motives to play and time spent gaming on the negative consequences of adolescent online computer gaming. Computers in Human Behavior, 28, 1379-1387.
+* Brown, R.I.F. (1991). Gaming, gambling and other addictive play. In J.H. Kerr & M.J. Apter (Eds.), Adult place: A reversal theory approach (pp. 101-118). Amsterdam: Swets & Zeitlinger.
+* Hellström, C., Nilsson, K. W., Leppert, J., & Åslund, C. (2012). Influences of motives to play and time spent gaming on the negative consequences of adolescent online computer gaming. Computers in Human Behavior, 28, 1379-1387.
+* Kuss, D., & Lopez-Fernandez, O. (2016). Internet addiction and problematic Internet use: A systematic review of clinical research. Retrieved from https://www.wjgnet.com/2220-3206/full/v6/i1/143.htm 
