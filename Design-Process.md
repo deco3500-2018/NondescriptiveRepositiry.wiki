@@ -19,7 +19,7 @@ The following contexts should be taken into consideration:
 Neuroimaging studies indicate that Internet gaming addiction shares similarities with other addictions, including substance dependence, at the molecular, neurocircuitry, and behavioral levels.
 
 Of all online gamers, 46% play MMORPGs, confirming their position as the most popular online games because they satisfy 3 main gaming motivations:
-achieve game goals: 
+### Achieve game goals: 
 advancing in the game (progressing via leveling up, acquiring status and power in the game), 
 competition, including challenging and dominating others.
 reputation and admiration from the gaming community for gaming achievements 
@@ -29,7 +29,7 @@ the social element in MMORPGs is particularly important for gamers because it is
 it denotes a complex interaction between real and virtual social networks, further blurring the boundaries between these networks, making MMORPGs inherently social spaces
 
 
-immerse in the game: 
+### Immerse in the game: 
 discovery, ie, exploring the game and “hidden” game content,
 role-playing via one’s avatar, customization of one’s online character (such as sex, race, profession, appearance) 
 escapism, ie, playing in order to avoid real life
@@ -37,18 +37,20 @@ an aspect of mood modification whereby individuals suffering from addictions ind
 
 In a nutshell, the mass appeal of MMORPGs rests on their versatility because they are tailored to gamers young and old, male and female, who have different game preferences. This mass appeal may have contributed to findings from research which indicate that online games, and specifically MMORPGs, are more addictive than any other types of both offline and online games because they reward players on partial reinforcement schedules, leading to maintenance of play.
 
-GAMING ADDICTION
+## GAMING ADDICTION
 
-Under the new DSM-5 framework, Internet gaming disorder refers to the “persistent and recurrent use of the Internet to engage in games, often with other players, leading to clinically significant impairment or distress as indicated by five (or more) [criteria] in a 12-month period. The diagnostic criteria are
-a preoccupation with gaming, 
-withdrawal symptoms, 
-tolerance (ie, spending more time gaming), 
-lack of control, 
-loss of other interests, 
-use despite negative consequences, 
-deception, 
-mood modification, 
+Under the new DSM-5 framework, Internet gaming disorder refers to the “persistent and recurrent use of the Internet to engage in games, often with other players, leading to clinically significant impairment or distress as indicated by five (or more) [criteria] in a 12-month period.
+The diagnostic criteria are
+* a preoccupation with gaming, 
+* withdrawal symptoms, 
+* tolerance (ie, spending more time gaming), 
+* lack of control, 
+* loss of other interests, 
+* use despite negative consequences, 
+* deception, 
+* mood modification, 
 losing a relationship, job, and similarly important aspects of life
+
 The psychological consequences include the following: sacrificing real-life relationships, other pastime activities, sleep, work, education, socializing, and relationships, obsession with gaming and a lack of real-life relationships, lack of attention, aggression and hostility, stress, dysfunctional coping, worse academic achievement, problems with verbal memory, low well-being and high loneliness.
 The following gaming motivations were found to be most commonly associated with gaming addiction: coping with daily stressors and escapism, online relationships, and mastery, control, recognition, completion, excitement, and challenge.
 Significantly more dependent gamers were found to prefer spending time with their online friends than their offline friends relative to nondependent gamers and felt their social needs were met better online than offline
