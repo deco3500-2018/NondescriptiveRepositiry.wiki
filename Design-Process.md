@@ -1,8 +1,9 @@
 # Week 9
-Wireframes completed
-User research being undertaken
 
-Kuss, D. J. (2013). Internet gaming addiction: current perspectives. Psychology Research and Behavior Management, 6, 125–137. https://doi.org/10.2147/PRBM.S39476
+### Wireframes completed
+### User research being undertaken
+
+* Kuss, D. J. (2013). Internet gaming addiction: current perspectives. Psychology Research and Behavior Management, 6, 125–137. https://doi.org/10.2147/PRBM.S39476
 The aim of this review is to provide an insight into 
 current perspectives on Internet gaming addiction using a holistic approach
 the mass appeal of online games, 
@@ -11,9 +12,9 @@ associated neuroimaging findings,
 the current diagnostic framework adopted by the American Psychiatric Association. 
 
 The following contexts should be taken into consideration: 
-the individual’s context is a significant factor that marks the dividing line between excessive gaming and gaming addiction
-the game context can gain particular importance for players, depending on their life situation and gaming preferences. 
-the cultural context is significant because it embeds the gamer in a community with shared beliefs and practices, endowing their gaming with particular meaning.
+* the individual’s context is a significant factor that marks the dividing line between excessive gaming and gaming addiction
+* the game context can gain particular importance for players, depending on their life situation and gaming preferences. 
+* the cultural context is significant because it embeds the gamer in a community with shared beliefs and practices, endowing their gaming with particular meaning.
 
 Neuroimaging studies indicate that Internet gaming addiction shares similarities with other addictions, including substance dependence, at the molecular, neurocircuitry, and behavioral levels.
 
