@@ -3,7 +3,7 @@
 ### Wireframes completed
 ### User research being undertaken
 
-* Kuss, D. J. (2013). Internet gaming addiction: current perspectives. Psychology Research and Behavior Management, 6, 125–137. https://doi.org/10.2147/PRBM.S39476
+* # Kuss, D. J. (2013). Internet gaming addiction: current perspectives. Psychology Research and Behavior Management, 6, 125–137. https://doi.org/10.2147/PRBM.S39476
 The aim of this review is to provide an insight into 
 current perspectives on Internet gaming addiction using a holistic approach
 the mass appeal of online games, 
