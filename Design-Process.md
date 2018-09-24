@@ -61,23 +61,28 @@ The meaning that is attached to the game can lead to excessive play which may ca
 the role of parents in children’s digital media use varies and can be placed along two extremes on a spectrum: 
 the parent as responsible actor in keeping children safe online 
 a role as a guide in children’s self-exploration of online opportunities
-Commercially available parental controls mainly focus on the former and their current uses fail to support families in managing digital media at home in a satisfactory way
+Commercially available parental controls mainly focus on the former and their current uses fail to support families in managing digital media at home in a satisfactory way.
+
 Four key functionalities afforded by parental controls (Zaman & Nouwen, 2016):
-Time restrictions: parents can define time slots in which children can go online (un)supervised;
-Content restrictions: parents can define what type of content the child cannot see or search online, or parents can block the type of information that can be uploaded or shared;
-Activity restrictions: parents can restrict economic activities (like in-app purchases), social activities (like approving friends children can interact with online), entertainment activities (like blocking multiplayer games);
-Monitoring and tracking: parents are provided with an overview of their children’s online activities.
+* Time restrictions: parents can define time slots in which children can go online (un)supervised;
+* Content restrictions: parents can define what type of content the child cannot see or search online, or parents can block the type of information that can be uploaded or shared;
+* Activity restrictions: parents can restrict economic activities (like in-app purchases), social activities (like approving friends children can interact with online), entertainment activities (like blocking multiplayer games);
+* Monitoring and tracking: parents are provided with an overview of their children’s online activities.
 Children often show discontent when their parents use these types of apps (Ko et al., 2015) and often find ways to circumvent or uninstall parental controls (Richardson, Resnick, Hansen, Derry, & Rideout, 2002).
+
 Five types of parental mediation (Zaman, Nouwen, Vanattenhoven, Deferrerre, & Van Looy, 2016):
-Restrictive mediation: parents impose restrictions with regards to how much time children spend with digital media, the activities children engage in, the content children consume, and where children can use digital media;
-Co-use: parents and children use digital media together. Parents join children when they need help or because they enjoy sharing the activities the children engage in
-Active mediation: parents and children talk about digital media such as time spent using digital media, use of devices, or the content children consume and/or purchases;
-Participatory learning: parents and children learn about digital media together while using digital media;
-Distant mediation: parents supervise their children’s digital media use from a distance. Parents employ this strategy either because they trust their child and thus grant them a degree of responsibility when using digital media (i.e., deference); or, when they decide they can allow their child to use digital media independently while keeping an eye on them from a distance (i.e., supervision).
+* Restrictive mediation: parents impose restrictions with regards to how much time children spend with digital media, the activities children engage in, the content children consume, and where children can use digital media;
+* Co-use: parents and children use digital media together. Parents join children when they need help or because they enjoy sharing the activities the children engage in
+* Active mediation: parents and children talk about digital media such as time spent using digital media, use of devices, or the content children consume and/or purchases;
+* Participatory learning: parents and children learn about digital media together while using digital media;
+* Distant mediation: parents supervise their children’s digital media use from a distance. Parents employ this strategy either because they trust their child and thus grant them a degree of responsibility when using digital media (i.e., deference); or, when they decide they can allow their child to use digital media independently while keeping an eye on them from a distance (i.e., supervision).
+
 Previous work in these fields has hinted towards the shortcomings of the current parental controls in proposing functionalities that allow parents to engage with young children’s digital media use (Nouwen, Van Mechelen, & Zaman, 2015), or support the trust relationship between parents and teens due to a lack of transparency in the design (Hartikainen, Iivari, & Kinnula, 2016). Also, research emphasizes the importance of mutual agreements about screen time for all family members.
+
 This work supports a move away from the generalized notion of the parent as an all-knowing authority in children’s online engagement and experiences (Zaman & Nouwen, 2016) towards mutual responsibility, learning experiences and interactions with and around digital media.
 9-12 year old and parents: The findings suggest that parents are more likely to trust technology and intermediaries than their children’s experiences with digital media. When parents have access to data about their children’s online activities, they lack the skills or knowledge to discuss the content children encounter online (Hashish et al., 2014) or to understand what actions parents should and/or can take
 The findings reveal that parents and children have different views on what the role of parents should be in children’s digital media use. 
+
 Children aged 13 to 15 and their parents emphasize different ways in which technologies can improve the negotiation of media agreements between family members. Possibly, the main challenge for designers lies within coming up with solutions for prolonged negotiations as parents and teenagers gain new experiences. 
 Children aged 9 to 12 and their parents perceive digital media in opposing ways. Hence, supporting families to disclose children’s experiences with media is complex. Apart from gathering and presenting data to parents, designers should think of ways to enrich data on children’s online activities by providing families with clues on how to engage with each other in these activities. Besides a focus on decreasing parental concerns, more effort is needed to explore ‘designerly’ opportunities that instill mutual learning on digital media between parent and child.
 
