@@ -57,7 +57,7 @@ Significantly more dependent gamers were found to prefer spending time with thei
 The meaning that is attached to the game can lead to excessive play which may cause a retreat from real life
 
 
-Nouwen, M., JafariNaimi, N., & Zaman, B. (n.d.). Parental controls: reimagining technologies for parent-child interaction, 17. https://dl.eusset.eu/bitstream/20.500.12015/2928/1/paper_28.pdf
+### Nouwen, M., JafariNaimi, N., & Zaman, B. (n.d.). Parental controls: reimagining technologies for parent-child interaction, 17. https://dl.eusset.eu/bitstream/20.500.12015/2928/1/paper_28.pdf
 the role of parents in children’s digital media use varies and can be placed along two extremes on a spectrum: 
 the parent as responsible actor in keeping children safe online 
 a role as a guide in children’s self-exploration of online opportunities
@@ -81,7 +81,7 @@ The findings reveal that parents and children have different views on what the r
 Children aged 13 to 15 and their parents emphasize different ways in which technologies can improve the negotiation of media agreements between family members. Possibly, the main challenge for designers lies within coming up with solutions for prolonged negotiations as parents and teenagers gain new experiences. 
 Children aged 9 to 12 and their parents perceive digital media in opposing ways. Hence, supporting families to disclose children’s experiences with media is complex. Apart from gathering and presenting data to parents, designers should think of ways to enrich data on children’s online activities by providing families with clues on how to engage with each other in these activities. Besides a focus on decreasing parental concerns, more effort is needed to explore ‘designerly’ opportunities that instill mutual learning on digital media between parent and child.
 
-Zaman, B., & Nouwen, M. (n.d.). Parental controls: advice for parents, researchers and industry, 9. http://eprints.lse.ac.uk/65388/1/__lse.ac.uk_storage_LIBRARY_Secondary_libfile_shared_repository_Content_EU%20Kids%20Online_EU_Kids_Online_Parental%20controls%20short%20report_2016.pdf
+### Zaman, B., & Nouwen, M. (n.d.). Parental controls: advice for parents, researchers and industry, 9. http://eprints.lse.ac.uk/65388/1/__lse.ac.uk_storage_LIBRARY_Secondary_libfile_shared_repository_Content_EU%20Kids%20Online_EU_Kids_Online_Parental%20controls%20short%20report_2016.pdf
 
 Children’s internet skills are an important factor in decreasing exposure to online risks. This finding has three important implications concerning the extension ‘from restrictions as an external control to a parent-child interaction that supports self-regulation and discernible participation’ (Lee & Chae, 2012, p. 260):
 When parents and children communicate well with each other, they can come to a better understanding of online risky behaviour. In the parental mediation literature, this is called active mediation, and refers to conversations parents initiate to explain, discuss and/or share critical comments with regard to (digital) media content or experiences (see, e.g., Gentile et al., 2012).
