@@ -7,6 +7,9 @@
 ### User interview analysis
 ### Prototype
 ### Initial app layout
+### User Personas
+
+![Persona](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/persona%201.jpg)
 
 
 
