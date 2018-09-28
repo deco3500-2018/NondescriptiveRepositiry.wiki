@@ -1,4 +1,4 @@
-![Persona](file:///C:/Users/scott/Desktop/persona%201.jpg)
+![Persona](https://gyazo.com/5a61bb28da58610a9b08725ae4afba5c)
 # Week 9 & Mid-Sem break
 
 ### Wireframes completed
