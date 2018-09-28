@@ -1,3 +1,4 @@
+![Persona](file:///C:/Users/scott/Desktop/persona%201.jpg)
 # Week 9 & Mid-Sem break
 
 ### Wireframes completed
