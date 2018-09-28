@@ -2,6 +2,10 @@
 
 ### Wireframes completed
 ### User research being undertaken
+### Interview and survey framework
+### User interview analysis
+### Prototype
+### Initial app layout
 
 * # Kuss, D. J. (2013). Internet gaming addiction: current perspectives. Psychology Research and Behavior Management, 6, 125–137. https://doi.org/10.2147/PRBM.S39476
 The aim of this review is to provide an insight into 
