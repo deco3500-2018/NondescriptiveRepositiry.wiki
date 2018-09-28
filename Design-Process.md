@@ -1,4 +1,4 @@
-# Week 9
+# Week 9 & Mid-Sem break
 
 ### Wireframes completed
 ### User research being undertaken
