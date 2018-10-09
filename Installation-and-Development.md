@@ -16,8 +16,8 @@ Download or clone the repo onto your local system
 ## Android and iOS specific development
 https://facebook.github.io/react-native/docs/getting-started.html
 
-
-
+## Start development server
+type npm start in your cli and then navigate to it via your Expo phone app
 
 ## Trouble shooting 
 If any errors occur you can seek help at
