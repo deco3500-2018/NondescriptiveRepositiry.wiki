@@ -81,6 +81,56 @@ Yes: 91.9%
 
 No: 8.1%
 
+If yes, how often do you play video games?
+
+Less than once a week: 37.1%
+
+Once a week: 5.7%
+
+2-3 times per week: 31.4%
+
+4-5 time per week: 17.1%
+
+everyday: 8.6%
+
+What platforms have you played games on?
+
+PC: 35.3%
+
+Smartphone/tablet: 79.4%
+
+Xbox one: 26.5%
+
+PS4: 14.7%
+
+Nintendo switch: 23.5%
+
+Nintendo 3DS: 5.9%
+
+DS: 2.9%
+
+Super Nintendo: 2.9%
+
+Games sphere: 2.9%
+
+Are you aware of recent issues surrounding game addiction amongst adolescents?
+
+Yes: 89.2%
+
+No: 10.8%
+
+Do you think that video games have an inherently negative effect on adolescents?
+
+Yes: 40.5%
+
+No: 51.4%
+
+Other: 
+
+* If they are addicted than yes.
+* Possibly, depending on the child in question.
+* Depends on the game and the adolescent.
+
 Parents
 
 
@@ -90,5 +140,3 @@ Adolescents
 
 
 Teachers
-
-
