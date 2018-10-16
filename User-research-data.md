@@ -49,7 +49,24 @@ Certain types of video games are used in school curriculum now. Including Minecr
 
 General
 
+Gender:
+Male: 51.4%
+Female: 32.2%
+Prefer not to say: 16.2%
 
+Age range:
+11-14: 5.4%
+15-17: 8.1%
+18-21: 18.9%
+22-25: 16.2%
+26-30: 10.8%
+31-36: 13.5%
+37-42: 2.7%
+42+: 24.3%
+
+Have you ever played a video game?
+Yes: 91.9%
+No: 8.1%
 
 Parents
 
