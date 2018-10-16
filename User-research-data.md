@@ -45,3 +45,20 @@ Other comments made by interviewee
 Story focussed games seem to help kids with story writing activities. But also appear to limit the child’s imagination. Also appear to help vocabulary.
 Certain types of video games are used in school curriculum now. Including Minecraft and a Pokémon style game (proper Pokémon not Go).
 
+# Survey results
+
+General
+
+
+
+Parents
+
+
+
+Adolescents
+
+
+
+Teachers
+
+
