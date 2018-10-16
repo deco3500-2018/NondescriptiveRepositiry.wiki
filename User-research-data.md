@@ -47,9 +47,9 @@ Certain types of video games are used in school curriculum now. Including Minecr
 
 # Survey results
 
-General
+## General
 
-Gender:
+### Gender:
 
 Male: 51.4%
 
@@ -57,7 +57,7 @@ Female: 32.2%
 
 Prefer not to say: 16.2%
 
-Age range:
+### Age range:
 
 11-14: 5.4%
 
@@ -75,13 +75,13 @@ Age range:
 
 42+: 24.3%
 
-Have you ever played a video game?
+### Have you ever played a video game?
 
 Yes: 91.9%
 
 No: 8.1%
 
-If yes, how often do you play video games?
+### If yes, how often do you play video games?
 
 Less than once a week: 37.1%
 
@@ -93,7 +93,7 @@ Once a week: 5.7%
 
 everyday: 8.6%
 
-What platforms have you played games on?
+### What platforms have you played games on?
 
 PC: 35.3%
 
@@ -113,13 +113,13 @@ Super Nintendo: 2.9%
 
 Games sphere: 2.9%
 
-Are you aware of recent issues surrounding game addiction amongst adolescents?
+### Are you aware of recent issues surrounding game addiction amongst adolescents?
 
 Yes: 89.2%
 
 No: 10.8%
 
-Do you think that video games have an inherently negative effect on adolescents?
+### Do you think that video games have an inherently negative effect on adolescents?
 
 Yes: 40.5%
 
@@ -131,12 +131,12 @@ Other:
 * Possibly, depending on the child in question.
 * Depends on the game and the adolescent.
 
-Parents
+## Parents
 
 
 
-Adolescents
+## Adolescents
 
 
 
-Teachers
+## Teachers
