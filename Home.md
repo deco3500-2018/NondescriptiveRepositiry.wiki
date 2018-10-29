@@ -5,4 +5,4 @@ Welcome to the NondescriptiveRepositiry wiki!
 * Adam Roe
 * Scott Phillips
 * Kyle Pettigrew
-* Joe Li
+* Joe Le
