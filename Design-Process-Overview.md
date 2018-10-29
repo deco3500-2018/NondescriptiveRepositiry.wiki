@@ -10,7 +10,7 @@ For our Project ‘ GamerWatch” it was an immediate choice within the team to 
 Our domain is Gaming addiction in Adolescents, we picked this domain because we found this issue is becoming more and more relevant with the growing influence of Videogames in young children's lives. Children are uniquely susceptible to gaming addiction in regards to most other addictions such as alcohol or drugs as they are inherently restricted by laws and age requirements whereas Video Games can played by anyone.
 In depth domain research was initially conducted in order to grasp a better understanding on the underlying issues surrounding our domain. This initial research helped the group formulate our initial solution concepts.
 
-Maybe link to User research from Joe
+[Academic Research](https://github.com/deco3500-2018/NondescriptiveRepositiry/wiki/Academic-Research)
 
 ## Initial Idea
 Our Initial Idea for the problem space was to create a system or application which allowed parents to set tasks and goals for their kids to complete which in turn would allow them time to play there games depending on the difficulty or time it took to complete the chore or task. This would be done through connecting the system or application connecting with the video game console or PC to restrict access until certain tasks had been completed.
