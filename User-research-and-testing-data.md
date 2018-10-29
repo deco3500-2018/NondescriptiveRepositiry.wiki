@@ -137,18 +137,18 @@ Other:
 Participant 1 - Jackson
 Task 1 Observations: Navigate To the Graphs screen and identify the data
 1.  Clicked on “Little Timmy”
+*"I like the name"
 1.  clicked on home
 1.  Clicked on “Little Timmy”
+*Had to click on "Little Timmy" Twice because he missed the graphs screen the first time
 1.  Tapped across to the graphs screen
+*Commented that the graph screen was a bit small
 1.  Identified the data
-"I like the name"
-Had to click on "Little Timmy" Twice because he missed the graphs screen the first time
-Commented that the graph screen was a bit small
-Asked if he could see both children's graphs next to each other
-“Graph labels are tiny”
-Doesn't know specifically each days game time is due to graph rounding
-“Does this graph update live in the app?”
-Clicks on each dot at the bottom of the screen and realises the other graph is a money equivalent 
+* “Graph labels are tiny”
+* Asked if he could see both children's graphs next to each other
+* Wants to know the specific gametime on each day
+* “Does this graph update live in the app?”
+* Clicks on each dot at the bottom of the screen and realises the other graph is a money equivalent 
 
 Task 2 Observations: Navigate to the settings screen
 - Starts on the Overall Money Spent screen
