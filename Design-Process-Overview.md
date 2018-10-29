@@ -38,14 +38,14 @@ Images from medium fidelity
 ###User Evaluation Data-
 Insert image of testing plan
 Usability Testing
-	In order to gain valuable information in regards to our Medium fidelity User testing we have conducted interviews on the individual's following our testing plan.
+	In order to gain valuable information in regards to our Medium fidelity User testing, we have conducted interviews on the individual's following our testing plan.
 
 
 ## Prototype
-
+Our prototype was designed to cover the main aspects of our concept. specifically, the ability to have multiple profiles, and the ability to keep track of a child's spending, and play time by both game and console. 
 
 ## Prototype Testing
-We tested our prototype with parents to evaluate how useable our prototype was with our target audience and to make sure that our prototype had the features that parents would want out of this style of app. Our prototype testing showed that, while styling needed to be improved as we already new, that the app addressed all the concerns that parents had in terms of their children’s gaming habits. Our prototype testing also showed that there was a easy to follow flow to the usage of the app that would only improve with better styling. 
+We tested our prototype with parents to evaluate how usable our prototype was with our target audience and to make sure that our prototype had the features that parents would want out of this style of app. Our prototype testing showed that, while styling needed to be improved as we already knew, that the app addressed all the concerns that parents had in terms of their children’s gaming habits. Our prototype testing also showed that there was a easy to follow flow to the usage of the app that would only improve with better styling. 
 
 ## Final Prototype
 The major changes between our first and final High-fidelity prototypes were with the styling of the app. Which not only improves its aesthetic but helped improve the usability of the app by better communicating the flow of the app to the user; i.e. showed them what buttons to tap and when. This improvement in styling also aligned the aesthetic of our high fidelity prototype with that of our medium fidelity prototype. The functionality of the app stayed more or less the same with the exception of some minor bug fixes here and there.
