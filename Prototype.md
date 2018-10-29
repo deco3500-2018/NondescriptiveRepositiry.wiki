@@ -22,7 +22,7 @@ To be done
 ## Settings
 On this screen, an admin or in some cases a user can alter app settings such as the daily, weekly and monthly play limits of the user.
 
-#High fidelity prototype
+# High fidelity prototype
 ![](https://i.imgur.com/gdAVwSN.png)
 ![](https://i.imgur.com/NnREJHN.png)
 ![](https://i.imgur.com/AwKzPvs.png)
