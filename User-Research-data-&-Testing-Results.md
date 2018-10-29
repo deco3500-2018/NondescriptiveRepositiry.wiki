@@ -155,34 +155,34 @@ Task 1 Observations: Navigate To the Gametime over a week graph screen and ident
 * Clicks on each dot at the bottom of the screen and realises the other graph is a money equivalent 
 
 Task 2 Observations: Navigate to the settings screen
-- Starts on the Overall Money Spent screen
-- Clicks on the cog symbol
+1. Starts on the Overall Money Spent screen
+1. Clicks on the cog symbol
 *"That was easy"
 
 Task 3 Observations: Navigate to the home screen
-- Starts on Settings page
-- Tries to tap the Gamerwatch title 
+1. Starts on Settings page
+1. Tries to tap the Gamerwatch title 
 *”Thought that would take me back haha”
-- Taps on bottom left icon
+1. Taps on bottom left icon
 *”this doesn’t look like it”
-- Taps on center icon
+1. Taps on center icon
 *The icon is a bit vague
 
 Task 4 Observations: View the running total gametime
-- Starts on home page
-- Clicks on “Little Timmy”
+1. Starts on home page
+1. Clicks on “Little Timmy”
 *”I remember this from last time”
 *likes the breakdown into most played game and system
 
 Task 5 Observations: Restrict Little Timmy’s internet privileges 
-- Starts on Total game time page
-- Clicks Home
+1. Starts on Total game time page
+1. Clicks Home
 *”hmm not here”
-- Clicks settings
-- Clicks parental controls
+1. Clicks settings
+1. Clicks parental controls
 *”This looks like it”
-- Clicks dropdown for specific controls
-- Clicks the internet restrictions slider
+1. Clicks dropdown for specific controls
+1. Clicks the internet restrictions slider
 Really likes the dropdown options for parental controls
 
 Interview Responses
@@ -223,27 +223,27 @@ Task 1 Observations: Navigate To the Gametime over a week graph screen and ident
 *”I’m good with technology(Sarcasm)”
 
 Task 2 Observations: Navigate to the settings screen
-- Starts on the Graphs screen
-- Clicks on the cog symbol
+1. Starts on the Graphs screen
+1. Clicks on the cog symbol
 *"Is that it?"
 
 Task 3 Observations: Navigate to the home screen
-- Starts on Settings page
-- Taps on center icon
+1. Starts on Settings page
+1. Taps on center icon
 *”I’ve got the hang of it now”
 
 Task 4 Observations: View the running total gametime
-- Starts on home page
-- Clicks on “Little Timmy”
+1. Starts on home page
+1. Clicks on “Little Timmy”
 *“Interesting”
 
 Task 5 Observations: Restrict Little Timmy’s internet privileges 
-- Starts on Total game time page
+1. Starts on Total game time page
 *”I think I know where this is”
-- Clicks parental controls
-- Clicks dropdown for specific controls
+1. Clicks parental controls
+1. Clicks dropdown for specific controls
 *”Oooo I like the options”
-- Clicks the internet restrictions slider
+1. Clicks the internet restrictions slider
 
 
 Interview Responses
@@ -280,28 +280,28 @@ Task 1 Observations: Navigate To the Gametime over a week graph screen and ident
 * “Okay, this is interesting”
 
 Task 2 Observations: Navigate to the settings screen
-- Starts on the Graph screen
-- Clicks on the cog symbol
+1. Starts on the Graph screen
+1. Clicks on the cog symbol
 *"Simple enough"
 
 Task 3 Observations: Navigate to the home screen
-- Starts on Settings page
-- Taps on center icon
+1. Starts on Settings page
+1. Taps on center icon
 *”To be honest that was a guess, what is that symbol?”
 
 Task 4 Observations: View the running total gametime
-- Starts on home page
-- Clicks on “Little Timmy”
+1. Starts on home page
+1. Clicks on “Little Timmy”
 *”Seems pretty simple to click around”
 
 Task 5 Observations: Restrict Little Timmy’s internet privileges 
-- Starts on Total game time page
-- Clicks settings
-- Clicks home
+1. Starts on Total game time page
+1. Clicks settings
+1. Clicks home
 *”err”
-- Clicks parental controls
-- Clicks dropdown for specific controls
-- Clicks the internet restrictions slider
+1. Clicks parental controls
+1. Clicks dropdown for specific controls
+1. Clicks the internet restrictions slider
 *” This is really hidden away, probably not good for parents who don’t know how to use their phones well”
 
 Interview Responses
@@ -331,26 +331,26 @@ Task 1 Observations: Navigate To the Gametime over a week graph screen and ident
 1.  Identified the data
 
 Task 2 Observations: Navigate to the settings screen
-- Starts on the Graph screen
-- Clicks on the cog symbol
+1. Starts on the Graph screen
+1. Clicks on the cog symbol
 
 Task 3 Observations: Navigate to the home screen
-- Starts on Settings page
-- Clicks the center icon
+1. Starts on Settings page
+1. Clicks the center icon
 
 Task 4 Observations: View the running total gametime
-- Starts on home page
-- Clicks on “Fat casey”
+1. Starts on home page
+1. Clicks on “Fat casey”
 *”Whats this? Messaging ay”
 *”Does “Fat Casey” not have a gametime?”
-- Clicks on “Little Timmy”
+1. Clicks on “Little Timmy”
 
 Task 5 Observations: Restrict Little Timmy’s internet privileges 
-- Starts on Total game time page
-- Clicks home
-- Clicks parental controls
-- Clicks dropdown for specific controls
-- Clicks the internet restrictions slider
+1. Starts on Total game time page
+1. Clicks home
+1. Clicks parental controls
+1. Clicks dropdown for specific controls
+1. Clicks the internet restrictions slider
 *”Did I go to quick?”
 
 Interview Responses
