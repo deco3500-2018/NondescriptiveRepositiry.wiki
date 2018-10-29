@@ -20,4 +20,6 @@ Each days time spent gaming is displayed in a pie chart, the user/admin can sele
 To be done
 
 ## Settings
-On this screen an admin or in some cases a user can alter app settings such as the daily, weekly and monthly play limits of the user.
+On this screen, an admin or in some cases a user can alter app settings such as the daily, weekly and monthly play limits of the user.
+
+#High fidelity prototype
