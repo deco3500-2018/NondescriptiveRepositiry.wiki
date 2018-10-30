@@ -53,4 +53,7 @@ http://www.sectorconnect.org.au/assets/28-2-How-to-deal-with-Video-Game-Addictio
 Control: A Collaborative and Education-Oriented Content Filtering
 Approach. In CHI ’14: Proceedings of the SIGCHI Conference on Human
 Factors in Computing Systems (pp. 1797–1806). New York: ACM.
-
+- Fortnite API.com · Free API for Fortnite!. (2018). Fortnite API.com (FREE!). Retrieved 30 October 2018, from https://fortniteapi.com/
+- Home | XboxAPI. (2018). Xboxapi.com. Retrieved 30 October 2018, from https://xboxapi.com/documentation
+- PSN API (Working October 2018) : Trophies, Games, Images, Profiles & Video API for PlayStation Network. (2018). Psnleaderboard.com. Retrieved 30 October 2018, from https://www.psnleaderboard.com/api/
+- Steam Web API - Valve Developer Community. (2018). Developer.valvesoftware.com. Retrieved 30 October 2018, from https://developer.valvesoftware.com/wiki/Steam_Web_API#GetUserStatsForGame_.28v0002.29
