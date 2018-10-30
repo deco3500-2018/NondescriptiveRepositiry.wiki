@@ -166,6 +166,8 @@ Absolutely.
 ![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/11png)
 ![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/12.png)
 ![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/13.png)
+## Data evaluation
+According to the data gathered in our general survey. While most people do play video games to some degree, most of those people play games on smartphones/tablets instead of more dedicated platforms. Also, while the majority of people are aware of the recent issues around adolescents and video game addiction, about 50% of them did not think that video games had an inherently negative effect on adolescents.  About half of our respondents were male and the majority of them were either over 42 years old (24.3%) or between the ages of 18 and 25 years old (35.1%).
 
 ## User Testing for Medium Fidelity Protocol
 ![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/protocol.png)
