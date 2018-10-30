@@ -102,6 +102,8 @@ As designer, is was my job to designer and implement the styling into our high f
 
 
 ## Kyle Pettigrew
+Designer, Programming, and Testing.
+As a programmer, it was my job to create the framework for the application inside of react native with the expo framework, as well as implement the graphs that are used to display the data including the styling, animation and interactivity of the graphs. As a designer it was my job to implement the majority of the styling of the app from the backgrounds to the navigation to the colours used, this excludes the buttons, text content and logo styling as they were done by zach. In addition to this I also contributed to creation of the survey as well as populated the data set. Finally I was responsible for ensuring the prototype was usable, ran on both iOS and android as well as deployable for showcase on any device via a url (and expo app).
 
 
 
