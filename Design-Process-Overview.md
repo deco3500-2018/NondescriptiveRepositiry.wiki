@@ -4,6 +4,7 @@
 
 ## Insert link to Brochure
 
+![](https://i.imgur.com/75rmXST.png)
 
 # Design Process Summary
 For our Project ‘ GamerWatch” it was an immediate choice within the team to focus our time and effort on good research and user testing as no one in the group is a parent and we felt our domain required a good understanding of what a parent is dealing with at a fundamental level when it comes down to this issue. To accomplish that we wanted to conduct as much User testing as possible whether it be Surveys, Interviews, Usability testing, User Evaluations , etc. All of this data would feed into a cycle of Defining, Designing, Prototyping, Evaluating. We Repeated this process through each stage of our project ultimately until we finished on our final prototype for the showcase.
