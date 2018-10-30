@@ -152,7 +152,20 @@ I would not let them play video games anymore.
 If you were provided with a system to monitor your child's gaming habits, would you use it?
 Absolutely. 
 
-
+# Survey data
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/1.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/2.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/3.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/4.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/5.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/6.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/7.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/8.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/9.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/10.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/11png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/12.png)
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/13.png)
 # Survey results
 
 ## General
