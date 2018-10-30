@@ -1,8 +1,8 @@
-## Insert link to poster
+## Poster
 
 ![](https://i.imgur.com/jMIXcte.png)
 
-## Insert link to Brochure
+## QR code pamphlet
 
 ![](https://i.imgur.com/75rmXST.png)
 
