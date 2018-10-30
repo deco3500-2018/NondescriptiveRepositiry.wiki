@@ -133,7 +133,8 @@ Other:
 * Depends on the game and the adolescent.
 
 
-## User Testing for Medium Fidelity
+## User Testing for Medium Fidelity Protocol
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/protocol.png)
 ###  Usability Testing Results
 
 Participant 1 - Jackson
