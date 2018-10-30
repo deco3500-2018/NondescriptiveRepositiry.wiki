@@ -34,7 +34,7 @@ According to the data gathered in our general survey. While most people do play 
 
 
 ## Medium Fidelity 
-Images from medium fidelity
+The medium fidelity prototype was in many ways an improved iteration of the Adobe XD wireframe design, having been built off its skeleton. This iteration of the prototype covers all areas of the functionality as defined by our domain and user research.
 ![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Game%20Watch-%20Home%20(Online)%403x.png)
 ![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Gamer%20Watch%20-%20Account%20(Today)%403x.png)
 ![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Game%20Watch%20-%20Account%20(Graphs%20-%20Time%20Played%2012%20Months%20System)%403x.png)
