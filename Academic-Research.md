@@ -34,5 +34,6 @@ Unfortunately, most existing parental control systems focus on the former and th
 - Content restrictions
 - Activity restrictions
 - Monitoring and tracking
+
 However, it has been found that children often show discontent when their parents enforce such apps and would find ways to bypass or completely uninstall them, due to the lack of transparency in the design of such apps (Richardson, Resnick, Hansen, Derry, & Rideout, 2002). Likewise, the findings from Zaman et. al also suggests that parents are more likely to trust technology and intermediaries than their children’s own experience with digital media. Even when parents have access to data about their children’s online activities, they still struggle to make critical elaborations and take the necessary actions due to the lack of skills and knowledge (Hashish et al., 2014). This opposing perception on digital media use between parents and adolescents presents an opportunity to explore a domain of solutions to help bridging this gap. The findings also suggest designers to incorporate more collaborative mediation approaches such as participatory learning, active mediation, co-use mediation in conjunction with distant mediation to give both parties freedom and a common ground to work with instead of the more traditional and authoritative restrictive mediation approach.
 
