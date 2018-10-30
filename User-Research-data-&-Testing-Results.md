@@ -37,7 +37,7 @@ Story focussed games seem to help kids with story writing activities. But also a
 Certain types of video games are used in school curriculum now. Including Minecraft and a Pokémon style game (proper Pokémon not Go).
 
 
-Interview Second – teacher
+Interview Two – teacher
 
 Have you noticed any differences in behaviour between kids who play video games and those who don’t? 
 
@@ -77,7 +77,7 @@ Yes if it just told me that they are playing a game then it would be useless, it
 
 
 
-Interview Third – teacher
+Interview Three – teacher
 Have you noticed any differences in behaviour between kids who play video games and those who don’t? 
 I cannot distinctly identify which kids play games more than another by just their looks. But from my experience, kids who play games tend to be more tired in class. 
 How many children do you have?
@@ -97,7 +97,7 @@ Yeah certainly. As long as it’s not so intrusive that it affects my relationsh
 
 
 
-Interview Fourth – teacher
+Interview Four – teacher
 
 Have you noticed any differences in behaviour between kids who play video games and those who don’t? 
 
@@ -133,7 +133,7 @@ Yes that would be very helpful. That would allow me to keep track of how much th
 
 
 
-Interview Fifth – teacher
+Interview Five – teacher
 
 Have you noticed any differences in behaviour between kids who play video games and those who don’t? 
 Yeah, I think kids who play video games are quicker at problem solving tasks, but are also more short-tempered. 
