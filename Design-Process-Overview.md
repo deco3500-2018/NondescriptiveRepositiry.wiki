@@ -28,6 +28,25 @@ It was decided that we would change the core idea of our application so instead 
 ## Medium Fidelity 
 The medium fidelity prototype was designed to test the look and feel of the final application and as such this iteration of the prototype covers all areas of the functionality as defined by our domain and user research. This include stat breakdowns by time period and game, purchase breakdowns, as well as a suite of parental control settings.
 
+## How to install and develop the source code
+##### Prerequisites
+The following need to be installed on the system
+* Node.js (including npm)
+
+#####  Download the Repo
+Download or clone the repo onto your local system
+
+##### Install dependencies
+1. First globally install the react cli `npm install -g react-native-cli` and real time editing tool expo globally via `npm install -g expo-cli` via your command line interface.
+
+2. Navigate to the local repo inside of a command line interface (terminal, powershell, cmd) first type in `npm install`
+
+##### Android and iOS native emulation development
+An excellent guide on how to enable native emulation when developing the application follow the [link](https://facebook.github.io/react-native/docs/getting-started.html)
+
+##### Start development server
+type npm start in your cli and then navigate to it via your Expo phone app, any changes you make to the source code while the server is running will automatically be pushed to devices running from the server.
+
 ### Screenshot Examples
 ![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Game%20Watch-%20Home%20(Online)%403x.png)
 ![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Gamer%20Watch%20-%20Account%20(Today)%403x.png)
