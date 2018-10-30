@@ -48,6 +48,7 @@ Images from medium fidelity
 Insert image of testing plan
 Usability Testing
 	In order to gain valuable information in regards to our Medium fidelity User testing, we have conducted interviews on the individual's following our testing plan.
+![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/protocol.png)
 
 
 ## Initial Prototype
