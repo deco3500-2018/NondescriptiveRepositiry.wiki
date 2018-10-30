@@ -25,23 +25,6 @@ Our Initial Idea for the problem space was to create a system or application whi
 It was decided that we would change the core idea of our application so instead of restricting video game usage or gamifying it that we would instead provide the service of information to the parents, their ultimate concern was how long their child was playing the video games and what it is there child is doing on the video games; so we decided to cater to that need by making our project more of an information tool in a parents toolbox.
 
 
-## Wireframes
-### First Iteration
-The initial rough wireframing for the design was completed before any background user research was conducted, being based on domain research and our own UX experience. These wireframes were completed usiing Adobe Ilustrator.
-
-![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/33c77b7f43c372717d969b55f9c319f5ce632be2/DECO3500%20Wireframes.png)
-![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/33c77b7f43c372717d969b55f9c319f5ce632be2/DECO3500%20Wireframes2.png)
-![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/33c77b7f43c372717d969b55f9c319f5ce632be2/DECO3500%20Wireframes3.png)
-![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/33c77b7f43c372717d969b55f9c319f5ce632be2/DECO3500%20Wireframes4.png)
-
-### Second Iteration
-The second iteration of the wireframes was slightly more consistent in their presentation and based more on concrete user research from the general survey. These wireframes were completed using Adobe XD.
-
-![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/1c5826c3cd659f5edfd221c7e4d518168ab1f158/Gamer%20Watch%20-%20Home%20WIREFRAME%403x.png)
-![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/1c5826c3cd659f5edfd221c7e4d518168ab1f158/iPhone%206-7-8%20%E2%80%93%202%403x.png)
-![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/1c5826c3cd659f5edfd221c7e4d518168ab1f158/iPhone%206-7-8%20%E2%80%93%203%403x.png)
-
-
 ## Data evaluation
 According to the data gathered in our general survey. While most people do play video games to some degree, most of those people play games on smartphones/tablets instead of more dedicated platforms. Also, while the majority of people are aware of the recent issues around adolescents and video game addiction, about 50% of them did not think that video games had an inherently negative effect on adolescents.  About half of our respondents were male and the majority of them were either over 42 years old (24.3%) or between the ages of 18 and 25 years old (35.1%).
 
