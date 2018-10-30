@@ -1,50 +1,157 @@
 # [Consent forms](https://docs.google.com/document/d/1F92cPXLPK4D4Q4Et5i55sBbUhgcyfT3DILaHpVmsbwM/edit?usp=sharing)
-# User research insights
+# User research insights ( Teachers )
 
  
-1.    Have you noticed any differences in behaviour between kids who play video games and those who don’t?
+Interview one – teacher
  
-Yes, kids who play videogames with parents are better behaved than the one plays videogames by himself.
+1.   Have you noticed any differences in behaviour between kids who play video games and those who don’t?
  
-2.   
-How often do you interact with
-video games?
+Yes, kids who play videogames with parents are better behaved than the ones who play video games by themselves.
+ 
+2.   How often do you interact with video games?
  
 Regularly, plays videogames often with own kids; usually after school. Also plays app games often.
  
-3.   
-Do you believe children play video
-games to much?
+3.   Do you believe children play video games too much?
  
 Depends on how much the kids can handle. But some children definitely play too much videogames.
  
-4.   
-Why do you think kids enjoy playing
-video games over other activities?
+4.   Why do you think kids enjoy playing video games over other activities?
  
 More exciting, visually stimulating. Also, because society is more screen focused now and the children think the games are more fun than other activities.
  
-5.   
-Is gaming addiction a real
-addiction?
+5.   Is gaming addiction a real addiction?
  
 Yes, it is a real addiction.
  
-6.   
-What would you do if your child was
-addicted to video games?
+6.   What would you do if your child was addicted to video games?
  
 Cut them off, monitor usage & behaviour in general.
  
-7.   
-If you were provided with a system
-to monitor your child's gaming habits, would you use it?
+7.   If you were provided with a system to monitor your child's gaming habits, would you use it?
  
 Yes, would be perfect if both parents were pro-occupied with i.e. work.
  
 Other comments made by interviewee
 Story focussed games seem to help kids with story writing activities. But also appear to limit the child’s imagination. Also appear to help vocabulary.
 Certain types of video games are used in school curriculum now. Including Minecraft and a Pokémon style game (proper Pokémon not Go).
+
+
+Interview Second – teacher
+
+Have you noticed any differences in behaviour between kids who play video games and those who don’t? 
+
+Yes they usually do dances and actions from popular video games, it's become a fad at our school.
+
+How many children do you have?
+
+0
+
+How often do you interact with video games?
+
+Outside of school activities very rarely, maybe once a week on my phone.
+
+Do you believe children play video games to much?
+
+Some of the kids in my class come to classes tired and barely able to focus on the class content due to gaming all night.
+
+Why do you think kids enjoy playing video games over other activities?
+
+Its an escape for them, some come from rough home lived and use it to escape from there parents or responsibilities.
+
+Is gaming addiction a real addiction?
+
+Absolutely.
+
+What would you do if your child was addicted to video games?
+
+They wouldn't be. And if by some miracle they were i’d consider taking the device away from them and setting limits for how long they can play.
+
+If you were provided with a system to monitor your child's gaming habits, would you use it?
+
+Yes depending on how much information it gave me.
+
+Could you elaborate.
+
+Yes if it just told me that they are playing a game then it would be useless, it needs to inform me of things I can’t immediately get on my own. What that is I couldn't tell you
+
+
+
+Interview Third – teacher
+Have you noticed any differences in behaviour between kids who play video games and those who don’t? 
+I cannot distinctly identify which kids play games more than another by just their looks. But from my experience, kids who play games tend to be more tired in class. 
+How many children do you have?
+I am still single. My experience with kids are only from school 
+How often do you interact with video games?
+Not as often anymore. I used to play nintendo 64 back when I was a lot younger but that’s about it. 
+Do you believe children play video games to much?
+I can’t really tell since I don’t have kids. But from the media, gaming seems to have become quite popular. They have gaming competition with millions of dollars in prizes nowadays. 
+Why do you think kids enjoy playing video games over other activities?
+Personally, I think it’s part of their nature. Most kids love having fun and games provide them exactly that.  
+Is gaming addiction a real addiction?
+I think it can be. There’s nothing wrong with gaming but I can see how playing games excessively can become an addiction. 
+What would you do if your child was addicted to video games?
+I would be quite disappointed about myself as a parent. But more importantly, I would do anything to help my child. 
+If you were provided with a system to monitor your child's gaming habits, would you use it?
+Yeah certainly. As long as it’s not so intrusive that it affects my relationship with my kids. 
+
+
+
+Interview Fourth – teacher
+
+Have you noticed any differences in behaviour between kids who play video games and those who don’t? 
+
+I have noticed a difference between the kids who play videogames and those who don’t. The kids who play video games seem to be less involved in more technical class activities like writing and grammar activities than other kids.
+
+How many children do you have?
+
+0
+
+How often do you interact with video games?
+
+Very little, I used to play them a bit when I was in school and university but since I started working I haven't really had the spare time.
+
+Do you believe children play video games to much?
+
+I believe that there are many kids who do play video games way too much for them to have a healthy lifestyle. But I have also seen kids who are avid gamers and are able to keep up with school work. 
+
+Why do you think kids enjoy playing video games over other activities?
+
+For some kids, it seems like they just haven’t found any other activities that they particularly like, but they enjoy playing video games so they play those to pass the time instead. But for other I think it’s just laziness.
+
+Is gaming addiction a real addiction?
+	
+Yes it's definitely real. I’ve heard about kids throwing massive fits at their parents when they tried to take away their gaming console.
+	
+What would you do if your child was addicted to video games?
+
+If i had a child that was addicted to video games. I wouldn’t outright ban them from playing video games but I would start limiting how much they could play them.  
+
+If you were provided with a system to monitor your child's gaming habits, would you use it?
+
+Yes that would be very helpful. That would allow me to keep track of how much they were playing video games without taking up too much of my time. It would also make it easier to determine whether my child is getting addicted to video games or not earlier on. 
+
+
+
+Interview Fifth – teacher
+
+Have you noticed any differences in behaviour between kids who play video games and those who don’t? 
+Yeah, I think kids who play video games are quicker at problem solving tasks, but are also more short-tempered. 
+How many children do you have?
+I have two children
+How often do you interact with video games?
+I have had some exposure to games when I was younger but that was 20 years ago so I can’t imagine how much it has changed over the years. 
+Do you believe children play video games to much?
+I do think some children are playing too much video games. 
+Why do you think kids enjoy playing video games over other activities?
+I think it’s because games are fun and they give you a sense of achievement. 
+Is gaming addiction a real addiction?
+Not that I know of. 
+What would you do if your child was addicted to video games?
+I would not let them play video games anymore.
+If you were provided with a system to monitor your child's gaming habits, would you use it?
+Absolutely. 
+
 
 # Survey results
 
