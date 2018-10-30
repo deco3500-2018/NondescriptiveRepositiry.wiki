@@ -44,10 +44,10 @@ The medium fidelity prototype was in many ways an improved iteration of the Adob
 
 ## Medium Fidelity Testing
 
-###User Evaluation Data-
+### User Evaluation Data-
 ![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/protocol.png)
 
-Usability Testing
+Usability Testing: 
 	In order to gain valuable information in regards to our Medium fidelity User testing, we have conducted interviews on the individual's following our testing plan.
 
 
