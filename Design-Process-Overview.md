@@ -42,16 +42,6 @@ The medium fidelity prototype was in many ways an improved iteration of the Adob
 ### Prototype Link
 [Gamer Watch Medium Fidelity Prototype](https://xd.adobe.com/view/b0fdb2df-7423-4e66-4103-6e4db56073f0-c6cc/)
 
-## Medium Fidelity Testing
-
-### User Evaluation Data-
-![](https://github.com/deco3500-2018/NondescriptiveRepositiry/blob/master/protocol.png)
-
-Usability Testing: 
-	In order to gain valuable information in regards to our Medium fidelity User testing, we have conducted interviews on the individual's following our testing plan.
-
-
-
 ## Initial Prototype
 Our prototype was designed to cover the main aspects of our concept. specifically, the ability to have multiple profiles, and the ability to keep track of a child's spending, and play time by both game and console. 
 ![Welcome home screen](https://lh3.googleusercontent.com/0cgCw8kOREjfXExug4_egzUXt3JhYhuji1t-zYRpLeW9HYBs06m0gysEQimQupugdsds-fTa0FM4FbcEfggj3Lh3mpdsH3vyWh3zkj9jxTgStqk_vQ2UxzToaAGfghcS_ExPcGA1ngJ8CFuqXHw6YN9uzaeY6ikIxxnT46FBmQI4RhKaURljyc2N2_pQPEhmbzpeXazsByLo4M6oL_z3o6DXLgRl_uztr5_efQkrFIq_7S4R460a8M5qCGOFLCamdgv1TLA4nKGSkN3sgK2FYNWphrMMWizKcGRRXpYeCsNDSzuOTnO_IFwI1lL0eUlodFVHD5kV2WebbqhYf8R67kYfkMLTfVlaV7-B5mTn0MWCUt5NpQZrld_Uj8oylhujOFecsmdsP1EcAvLDNkHsVZGpHCouFlBTK5NfzcwnbHB0QzLx1sUoaaHQ6T2Ekn_baXTxFjOmWoXOQOZjPkeIWGmuVtXzm4ZH7K_ztChCUfjwZ33MxvmjENvmAz-8lhUK8harCpMw42ZujQQiN_x1O3qBk4RHABtLMwhDDtAhQQSHHvJM-u0sCJGIoXJOCwvk5BXEoVOUIDaYnQTNf4mXzpRFA1axtnHxJEU3p1XCvQ_U6lbrSG3I00cA2dJP0LduDea7Rh6IqAe19IXlWL99cOYRJsXCG26XppzK0BR8IRw2LCJV4rA2F9lvjg=w720-h1480-no)
