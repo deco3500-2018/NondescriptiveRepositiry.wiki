@@ -14,6 +14,18 @@ The second iteration of the wireframes was slightly more consistent in their pre
 ![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/1c5826c3cd659f5edfd221c7e4d518168ab1f158/iPhone%206-7-8%20%E2%80%93%202%403x.png)
 ![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/1c5826c3cd659f5edfd221c7e4d518168ab1f158/iPhone%206-7-8%20%E2%80%93%203%403x.png)
 
+## Medium Fidelity 
+The medium fidelity prototype was designed to test the look and feel of the final application and as such this iteration of the prototype covers all areas of the functionality as defined by our domain and user research. This include stat breakdowns by time period and game, purchase breakdowns, as well as a suite of parental control settings.
+
+### Screenshot Examples
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Game%20Watch-%20Home%20(Online)%403x.png)
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Gamer%20Watch%20-%20Account%20(Today)%403x.png)
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Game%20Watch%20-%20Account%20(Graphs%20-%20Time%20Played%2012%20Months%20System)%403x.png)
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Gamer%20Watch%20-%20Parental%20Controls%20%E2%80%93%202%403x.png)
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Game%20Watch%20-%20Options%20%5BAccount%20Settings%5D%20%E2%80%93%206%403x.png)
+
+### Prototype Link
+[Gamer Watch Medium Fidelity Prototype](https://xd.adobe.com/view/b0fdb2df-7423-4e66-4103-6e4db56073f0-c6cc/)
 
 # Functional Prototype
 The functional prototype went through two major revisions in both layout and styling
