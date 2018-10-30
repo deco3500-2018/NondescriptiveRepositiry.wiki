@@ -1,4 +1,21 @@
+# Wireframes
+## First Iteration
+The initial rough wireframing for the design was completed before any background user research was conducted, is based on domain research and our own UX experience. These wireframes were completed using Adobe Illustrator.
 
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/33c77b7f43c372717d969b55f9c319f5ce632be2/DECO3500%20Wireframes.png)
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/33c77b7f43c372717d969b55f9c319f5ce632be2/DECO3500%20Wireframes2.png)
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/33c77b7f43c372717d969b55f9c319f5ce632be2/DECO3500%20Wireframes3.png)
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/33c77b7f43c372717d969b55f9c319f5ce632be2/DECO3500%20Wireframes4.png)
+
+## Second Iteration
+The second iteration of the wireframes was slightly more consistent in their presentation and based more on concrete user research from the general survey. These wireframes were completed using Adobe XD.
+
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/1c5826c3cd659f5edfd221c7e4d518168ab1f158/Gamer%20Watch%20-%20Home%20WIREFRAME%403x.png)
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/1c5826c3cd659f5edfd221c7e4d518168ab1f158/iPhone%206-7-8%20%E2%80%93%202%403x.png)
+![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/1c5826c3cd659f5edfd221c7e4d518168ab1f158/iPhone%206-7-8%20%E2%80%93%203%403x.png)
+
+
+# Functional Prototype
 The functional prototype went through two major revisions in both layout and styling
 
 ## First Iteration
