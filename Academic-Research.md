@@ -8,15 +8,15 @@ According to Kuss et. al, Massive Multiplayer Online Role Playing Games (MMORPGs
 ## Gaming addiction as a disorder
 
 Although gaming addiction is yet to be considered as a unique disorder, it is still recognised as a condition similar to that of pathological gambling addiction and substance abuse. According to the DSM-5 framework, gaming addiction refers to the “persistent and recurrent use of the Internet to engage in games, often with other players, leading to clinically significant impairment or distress as indicated by the following five (or more) criteria in a 12-month period.” 
-a preoccupation with gaming, 
-withdrawal symptoms, 
-tolerance (ie, spending more time gaming), 
-lack of control, 
-loss of other interests, 
-use despite negative consequences, 
-deception, 
-mood modification, 
-losing a relationship, job, and similarly important aspects of life
+- a preoccupation with gaming, 
+- withdrawal symptoms, 
+- tolerance (ie, spending more time gaming), 
+- lack of control, 
+- loss of other interests, 
+- use despite negative consequences, 
+- deception, 
+- mood modification, 
+- losing a relationship, job, and similarly important aspects of life
 
 Dupon et. al suggests a 5-step approach that anyone can use to assess and deal with gaming addiction. (Dupon, n.d) Firstly, the wellbeing of the subject should be assessed through a set of questions such as major life events and achievements to determine whether these factors have an impact on the subject’s behaviour. Secondly, the gaming behaviour is assessed through a series of questions based on the DSM-5 criteria. This data is then used to identify which of the gamer profile the subject might fit into in order to generate an accurate treatment approach. Thirdly, a set of communication & support guidelines is established to prepare the subject and their family for this ongoing issue and help the subject cope with it effectively. Next, underlying beliefs and thoughts that might have led the subject to adopt a negative/addictive coping strategy should be identified and redirected into a more positive one. Last but not least, a healthy coping mechanism that leads to behaviour change should be adopted alongside a penalty and reward system as incentives to motivate the subject. The full version of this manual can be found at http://www.sectorconnect.org.au/assets/28-2-How-to-deal-with-Video-Game-Addiction-A-manual-for-parents-and-professionals-edition1.pdf
 
