@@ -1,4 +1,7 @@
 ## Insert link to poster
+
+![](https://i.imgur.com/jMIXcte.png)
+
 ## Insert link to Brochure
 
 
