@@ -37,3 +37,20 @@ Unfortunately, most existing parental control systems focus on the former and th
 
 However, it has been found that children often show discontent when their parents enforce such apps and would find ways to bypass or completely uninstall them, due to the lack of transparency in the design of such apps (Richardson, Resnick, Hansen, Derry, & Rideout, 2002). Likewise, the findings from Zaman et. al also suggests that parents are more likely to trust technology and intermediaries than their children’s own experience with digital media. Even when parents have access to data about their children’s online activities, they still struggle to make critical elaborations and take the necessary actions due to the lack of skills and knowledge (Hashish et al., 2014). This opposing perception on digital media use between parents and adolescents presents an opportunity to explore a domain of solutions to help bridging this gap. The findings also suggest designers to incorporate more collaborative mediation approaches such as participatory learning, active mediation, co-use mediation in conjunction with distant mediation to give both parties freedom and a common ground to work with instead of the more traditional and authoritative restrictive mediation approach.
 
+## Bibliography 
+
+- Kuss, D. J. (2013). Internet gaming addiction: current perspectives. Psychology Research and Behavior Management, 6, 125–137. 
+https://doi.org/10.2147/PRBM.S39476
+- Nouwen, M., JafariNaimi, N., & Zaman, B. (n.d.). Parental controls: reimagining technologies for parent-child interaction, 17. 
+https://dl.eusset.eu/bitstream/20.500.12015/2928/1/paper_28.pdf
+- Zaman, B., & Nouwen, M. (n.d.). Parental controls: advice for parents, researchers and industry, 9. 
+http://eprints.lse.ac.uk/65388/1/__lse.ac.uk_storage_LIBRARY_Secondary_libfile_shared_repository_Content_EU%20Kids%20Online_EU_Kids_Online_Parental%20controls%20short%20report_2016.pdf
+- Dupon, S. (n.d). How to deal with Gaming Addiction 
+http://www.sectorconnect.org.au/assets/28-2-How-to-deal-with-Video-Game-Addiction-A-manual-for-parents-and-professionals-edition1.pdf
+- Clune, Stephen. (2010). Design for Behavioral Change. Journal of Design Strategies. 4. 
+- Richardson CR, Resnick PJ, Hansen DL, Derry HA, Rideout VJ. Does Pornography-Blocking Software Block Access to Health Information on the Internet?. JAMA. 2002;288(22):2887–2894. doi:10.1001/jama.288.22.2887
+- Hashish, Y., Bunt, A., & Young, J. E. (2014). Involving Children in Content
+Control: A Collaborative and Education-Oriented Content Filtering
+Approach. In CHI ’14: Proceedings of the SIGCHI Conference on Human
+Factors in Computing Systems (pp. 1797–1806). New York: ACM.
+
