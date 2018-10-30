@@ -53,6 +53,12 @@ We tested our prototype with parents to evaluate how usable our prototype was wi
 
 ## Final Prototype
 The major changes between our first and final High-fidelity prototypes were with the styling of the app. Which not only improves its aesthetic but helped improve the usability of the app by better communicating the flow of the app to the user; i.e. showed them what buttons to tap and when. This improvement in styling also aligned the aesthetic of our high fidelity prototype with that of our medium fidelity prototype. The functionality of the app stayed more or less the same with the exception of some minor bug fixes here and there.
+![](https://i.imgur.com/gdAVwSN.png)
+![](https://i.imgur.com/NnREJHN.png)
+![](https://i.imgur.com/AwKzPvs.png)
+![](https://i.imgur.com/MlphjPj.png)
+![](https://i.imgur.com/b5ZqTNh.png)
+![](https://i.imgur.com/9BfnLTo.png)
 
 ## Roles
 
