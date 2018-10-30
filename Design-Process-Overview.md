@@ -25,12 +25,8 @@ Our Initial Idea for the problem space was to create a system or application whi
 It was decided that we would change the core idea of our application so instead of restricting video game usage or gamifying it that we would instead provide the service of information to the parents, their ultimate concern was how long their child was playing the video games and what it is there child is doing on the video games; so we decided to cater to that need by making our project more of an information tool in a parents toolbox.
 
 
-## Data evaluation
-According to the data gathered in our general survey. While most people do play video games to some degree, most of those people play games on smartphones/tablets instead of more dedicated platforms. Also, while the majority of people are aware of the recent issues around adolescents and video game addiction, about 50% of them did not think that video games had an inherently negative effect on adolescents.  About half of our respondents were male and the majority of them were either over 42 years old (24.3%) or between the ages of 18 and 25 years old (35.1%).
-
-
 ## Medium Fidelity 
-The medium fidelity prototype was in many ways an improved iteration of the Adobe XD wireframe design, having been built off its general framework skeleton. This iteration of the prototype covers all areas of the functionality as defined by our domain and user research.
+The medium fidelity prototype was designed to test the look and feel of the final application and as such this iteration of the prototype covers all areas of the functionality as defined by our domain and user research. This include stat breakdowns by time period and game, purchase breakdowns, as well as a suite of parental control settings.
 
 ### Screenshot Examples
 ![](https://raw.githubusercontent.com/deco3500-2018/NondescriptiveRepositiry/7b2f1f18d45b7ef900c4bd2e435d624dfe7e40ad/Game%20Watch-%20Home%20(Online)%403x.png)
@@ -75,7 +71,8 @@ As designer, is was my job to designer and implement the styling into our high f
 
 
 ## Adam Roe
-
+Lead Designer, User Researcher and Testing
+As the lead designer, it was my job to come up with the overall look and feel of the application. In this role, I was responsible for creating the initial wireframes iterations and the medium fidelity prototype while also advising the styling of the functional prototype. I also, in regards to research and testing, initiated the general research survey and conducted testing to help further the applications design.
 
 
 ## Kyle Pettigrew
