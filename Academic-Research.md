@@ -1,4 +1,4 @@
-#Academic research
+
 
 In order to accurately establish design requirements for our prototype, we began with exploring and setting guidelines/scope for the design process through extensive research. 
 
