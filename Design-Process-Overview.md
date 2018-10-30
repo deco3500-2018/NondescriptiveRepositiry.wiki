@@ -85,3 +85,5 @@ As a programmer, it was my job to create the framework for the application insid
 
 
 ## Joe le
+Visual designer, Academic Research and User Research
+As a researcher, I was responsible for gathering preliminary research data and user profiles, generating initial system requirements and consulting team members about our users and general context based on the research. As a visual designer, it was my job to collaborate with other members to work on the medium fidelity prototype, design the promotional poster and ensure a consistent style guide across our designs as well as overall aesthetics. 
